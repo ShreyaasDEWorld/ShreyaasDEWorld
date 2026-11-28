@@ -6,7 +6,7 @@
 
 ---
 
-14+ years of experience in Database Administration, Data Engineering,
+15+ years of experience in Database Administration, Data Engineering,
 Cloud Data Platforms and AI-powered applications.
 
 Currently exploring the intersection of:
