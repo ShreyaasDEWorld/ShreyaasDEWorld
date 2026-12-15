@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Shreyaas Dhamore
 
-### Database Architect | Data Engineer | Agentic AI Enthusiast
+### Database Architect | Data Engineer | Agentic AI | Snowflake |
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ShreyaasDEWorld&label=Profile%20Views&color=0e75b6&style=flat)
 
